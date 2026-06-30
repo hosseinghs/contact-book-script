@@ -1,5 +1,8 @@
-read -p "what is your name" name
-read -p "what is your phone number" phone_number
+set -euo pipefail
 
-echo "$name - $phone_number" >> contacts.txt
+create_contact() {
+    read -p "what is your name" name
+    read -p "what is your phone number" phone_number
 
+    echo "$name - $phone_number" >> contacts.txt
+}
